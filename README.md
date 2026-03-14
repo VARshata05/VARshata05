@@ -17,11 +17,6 @@ Here are some ideas to get you started:
 <p align="center">
   <em>Developer | Problem Solver | Building things that matter 🚀</em>
 </p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=VARshata05&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-</p>
-
 ---
 
 ## 🙋‍♀️ About Me
@@ -53,7 +48,6 @@ Here are some ideas to get you started:
 | Project | Description | Tech |
 |--------|-------------|------|
 | [🤖 RakshaAiBot](https://github.com/VARshata05/RakshaAiBot) | AI healthcare chatbot — symptom checker, report interpreter & specialist recommender | JavaScript, AI |
-| [📚 RevaLit](https://github.com/VARshata05/RevaLit) | *(Coming soon — description TBD)* | Python |
 | [🧑‍🏫 Teacher in Machine](https://github.com/VARshata05/teacher-in-machine) | Interactive learning platform | HTML |
 | [✅ SmartTaskManager](https://github.com/VARshata05/SmartTaskManager) | Desktop task manager with OOP, PriorityQueue & XML persistence | Java Swing |
 | [🌍 Tourism Management System](https://github.com/VARshata05/tourism-management-system) | Web app for trip planning, bookings & budget-based destination finder | HTML |
@@ -64,10 +58,17 @@ Here are some ideas to get you started:
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VARshata05&show_icons=true&theme=tokyonight" alt="GitHub Stats" width="47%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=VARshata05&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats" width="47%"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VARshata05&layout=compact&theme=tokyonight" alt="Top Languages" width="47%"/>
 </p>
 
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=VARshata05&theme=tokyonight" alt="GitHub Streak" width="60%"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=VARshata05&theme=tokyonight&row=1&column=6&no-frame=true" alt="Trophies"/>
+</p>
 ---
 
 ## 🤝 Connect with Me
